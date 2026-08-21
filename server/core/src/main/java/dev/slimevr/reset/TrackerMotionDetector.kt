@@ -97,6 +97,6 @@ class TrackerMotionDetector(private val trackersProvider: () -> List<Tracker>) {
 		private const val SAMPLE_MS = 100L
 		private const val WINDOW_SAMPLES = 5
 		private const val IDLE_STOP_MS = 5000L
-		private const val MOVEMENT_THRESHOLD = 4 * 0.125f
+		private const val MOVEMENT_THRESHOLD = 0.125f
 	}
 }

@@ -114,7 +114,7 @@ class VRServer @JvmOverloads constructor(
 	val protocolAPI: ProtocolAPI
 	private val timer = Timer()
 	private val resetTimerManager = ResetTimerManager()
-	private val trackerMotionDetector = TrackerMotionDetector { trackers.filter { it.trackerPosition != null } }
+	private val trackerMotionDetector = TrackerMotionDetector { trackers.filter { !it.isComputed && !it.isInternal && it.trackerPosition != null } }
 	val fpsTimer = NanoTimer()
 
 	@JvmField
